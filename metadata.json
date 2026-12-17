@@ -1,7 +1,7 @@
 {
   "name": "Visual Lab #01",
   "description": "Oggetto collezionabile di test su Solana Devnet.",
-  "image": "https://github.com/LupinMI/NFT/blob/main/IMG_20230708_193904.jpg",
+  "image": "https://raw.githubusercontent.com/LupinMI/NFT/refs/heads/main/IMG_20230708_193904.jpg",
   "attributes": [
     { "trait_type": "Progetto", "value": "Visual Lab" },
     { "trait_type": "Fase", "value": "Devnet Prototype" }
